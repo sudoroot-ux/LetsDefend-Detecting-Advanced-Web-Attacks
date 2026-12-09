@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Legacy source repository.** The maintained report now lives in the consolidated [LetsDefend portfolio — Detecting Advanced Web Attacks](https://github.com/sudoroot-ux/LetsDefend/tree/main/labs/detection-engineering/detecting-advanced-web-attacks). Original files and Git history are retained here for provenance.
+
 # Detecting Advanced Web Attacks
 
 > **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/detection-engineering/advanced-web-attacks). This repository preserves the original illustrated report and its history.
